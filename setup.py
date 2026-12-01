@@ -23,7 +23,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            # 'control_vehicle = ros2_aeb_simulation.control_vehicle:main',
+            'vehicle_simulator = ros2_aeb_simulation.vehicle_simulator:main',
+            'obstacle_simulator = ros2_aeb_simulation.obstacle_simulator:main',
         ],
     },
 )
