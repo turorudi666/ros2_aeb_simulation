@@ -25,6 +25,7 @@ setup(
         'console_scripts': [
             'vehicle_simulator = ros2_aeb_simulation.vehicle_simulator:main',
             'obstacle_simulator = ros2_aeb_simulation.obstacle_simulator:main',
+            'aeb_controller = ros2_aeb_simulation.aeb_controller:main',
         ],
     },
 )
