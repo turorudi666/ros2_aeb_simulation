@@ -8,7 +8,7 @@ class ObstacleSimulator(Node):
     def __init__(self):
         super().__init__('obstacle_simulator')
 
-        self.obstacle_position = 1000.0
+        self.obstacle_position = 120.0
 
         self.distance_pub = self.create_publisher(
             Float32, '/obstacle/distance', 10

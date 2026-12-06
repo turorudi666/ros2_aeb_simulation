@@ -8,7 +8,7 @@ class VehicleSimulator(Node):
     def __init__(self):
         super().__init__('vehicle_simulator')
 
-        self.speed = 50.0 / 3.6  # Kezdeti sebesség: 50 km/h
+        self.speed = 50.0 / 3.6 
         self.position = 0.0
         self.dt = 0.1
 

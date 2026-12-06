@@ -13,6 +13,7 @@ setup(
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
         (os.path.join('share', package_name), glob('launch/*launch.[pxy][yma]*')), 
+        (os.path.join('share', package_name, 'config'), glob('config/*.rviz')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -26,6 +27,7 @@ setup(
             'vehicle_simulator = ros2_aeb_simulation.vehicle_simulator:main',
             'obstacle_simulator = ros2_aeb_simulation.obstacle_simulator:main',
             'aeb_controller = ros2_aeb_simulation.aeb_controller:main',
+            'visualizer = ros2_aeb_simulation.visualizer:main',
         ],
     },
 )
