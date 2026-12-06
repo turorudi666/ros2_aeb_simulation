@@ -8,7 +8,7 @@ A rendszer egy haladó jármű és egy előtte elhelyezkedő, álló akadály k�
 
 A rendszer működése RViz2 segítségével háromdimenziós környezetben követhető nyomon, ahol megjelenik a jármű, az akadály, az aktuális sebesség, a távolság és az AEB állapota.
 
-A projekt a Széchenyi István Egyetem Autonóm Járműrendszerek tárgyának nagy féléves beadandójaként készült.
+A projekt a Széchenyi István Egyetem Autonóm járművek és robotok programozása (GKNB_AUTM078) tantárgyának nagy féléves beadandójaként készült.
 
 ## 2. Felhasznált technológiák
 
@@ -261,7 +261,7 @@ A megvalósított rendszer oktatási és demonstrációs célú szimuláció, ne
 
 **Egyetem:** Széchenyi István Egyetem
 
-**Tantárgy:** Autonóm Járműrendszerek
+**Tantárgy:** Autonóm járművek és robotok programozása (GKNB_AUTM078)
 
 **Fejlesztési környezet:** ROS2 Humble, Python, Ubuntu 22.04, WSL2
 
