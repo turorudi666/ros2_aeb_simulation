@@ -18,7 +18,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Danis Balazs',
-    maintainer_email='bldanis04@gmail.com',
+    maintainer_email='b1danis04@gmail.com',
     description='ROS2-based automatic emergency braking system simulation',
     license='GNU General Public License v3.0',
     tests_require=['pytest'],
